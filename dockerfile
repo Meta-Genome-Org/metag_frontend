@@ -16,7 +16,7 @@ EXPOSE 3000
 RUN npm run build
 
 #deploy 
-FROM nginx:alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae as production
+FROM nginx:alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8 as production
 
 # Apply Alpine security fixes the base image doesn't include yet. CI passes
 # today's date as OS_UPDATES_DATE so this layer is rebuilt at least daily.
